@@ -16,10 +16,12 @@ alternate game releases
 2. https://gamejolt.com/games/Temporal_Light/917329
 
 rivals of aether mods
-https://steamcommunity.com/sharedfiles/filedetails/?id=3219813397
-https://steamcommunity.com/sharedfiles/filedetails/?id=3238062347
 
-minecraft mod
+1. https://steamcommunity.com/sharedfiles/filedetails/?id=3219813397
+2. https://steamcommunity.com/sharedfiles/filedetails/?id=3238062347
+
+Minecraft mod
+
 https://github.com/SpaceTimeWarrior/temporallight_mod
 
 game wikis
