@@ -6,4 +6,5 @@ unless they are in one game things that change are not available
 
 here is a list of game wikis:
 [Temporal Light Jem of twilight](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki)
+[Temporal Light shadow flame](https://github.com/SpaceTimeWarrior/Temporal-Light-shadow-flame/wiki)
 
